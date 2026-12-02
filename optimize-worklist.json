@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T11:06:48.499Z",
+ "updated": "2026-12-02T15:30:35.373Z",
  "std": {
   "counter": "姣忔寜閽?lines>=8",
   "queue": "takeLines>=8 & scenes>=8",
@@ -10,96 +10,6 @@
  },
  "total": 520,
  "queue": [
-  {
-   "file": "fridge.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "fuyinjian.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "gangsiqiu.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "ganzaoji.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "gengxin.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "gongdao.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "guajian.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "guanbimen.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "guandongzhu.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
-  {
-   "file": "guapai.html",
-   "kind": "counter",
-   "fresh": 9,
-   "target": 24,
-   "deficit": 15,
-   "detail": "btns=3",
-   "std": "姣忔寜閽?lines>=8"
-  },
   {
    "file": "guazhong.html",
    "kind": "counter",
@@ -4066,6 +3976,96 @@
   },
   {
    "file": "fankui.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "fridge.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "fuyinjian.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "gangsiqiu.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "ganzaoji.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "gengxin.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "gongdao.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "guajian.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "guanbimen.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "guandongzhu.html",
+   "kind": "counter",
+   "fresh": 24,
+   "target": 24,
+   "deficit": 0,
+   "detail": "btns=3",
+   "std": "姣忔寜閽?lines>=8"
+  },
+  {
+   "file": "guapai.html",
    "kind": "counter",
    "fresh": 24,
    "target": 24,
